@@ -58,5 +58,5 @@ First versioned release: the platform as it runs in production at
   [docs.wifios.co.ke](https://docs.wifios.co.ke).
 
 
-[Unreleased]: https://github.com/ManLikeGanga19-tech/wifios/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/ManLikeGanga19-tech/wifios/releases/tag/v1.0.0
+[Unreleased]: https://github.com/danamotech/wifios/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/danamotech/wifios/releases/tag/v1.0.0
