@@ -6,7 +6,7 @@
 
 Hotspot, PPPoE and static-IP billing on M-Pesa · MikroTik provisioning · field operations
 
-[![Version](https://img.shields.io/github/v/release/ManLikeGanga19-tech/wifios?label=version)](https://github.com/ManLikeGanga19-tech/wifios/releases)
+[![Version](https://img.shields.io/github/v/release/danamotech/wifios?label=version)](https://github.com/danamotech/wifios/releases)
 [![Status](https://img.shields.io/badge/status-in%20production-0a7)](https://wifios.co.ke)
 [![License](https://img.shields.io/badge/license-proprietary-lightgrey)](LICENSE)
 
@@ -86,7 +86,7 @@ Explore everything hands-on in the read-only demo: **[demo.wifios.co.ke](https:/
 
 ## Releases
 
-Versions follow [Semantic Versioning](https://semver.org). See [Releases](https://github.com/ManLikeGanga19-tech/wifios/releases)
+Versions follow [Semantic Versioning](https://semver.org). See [Releases](https://github.com/danamotech/wifios/releases)
 and the [changelog](CHANGELOG.md).
 
 ## Get started
